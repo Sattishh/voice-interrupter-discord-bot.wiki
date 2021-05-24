@@ -1,1 +1,1 @@
-Welcome to the voice-interrupter-discord-bot wiki!
+Go to [Setup](https://github.com/Sattishh/voice-interrupter-discord-bot/wiki/Setup) to Run the Bot!
