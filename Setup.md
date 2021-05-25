@@ -23,8 +23,8 @@ Fill the **config.json** file with:
 
 Go to **Discord Settings** > **Advanced** > **Turn on Developer Mode**. This will allow you to copy a User ID when you right click the user. 
 
-* **Annoying Sound** - _The sound which it plays over the Targetted User talking.
-Default is set to **"amogus.mp3"** but you can add another mp3 file and change this file in the **config.json**_
+* **Annoying Sound** - _The sound which it plays over the Targetted User talking.<br>
+Default is set to **"amogus.mp3"** but you can add another mp3 file (add it into the audio folder) and change this file in the **config.json**._
 
 ## ⚙ Install dependencies
 Run the **install.bat** file - _This will install all the packages needed for the Discord Bot_
