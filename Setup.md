@@ -27,7 +27,7 @@ Go to **Discord Settings** > **Advanced** > **Turn on Developer Mode**. This wil
 Default is set to **"amogus.mp3"** but you can add another mp3 file (add it into the audio folder) and change this file in the **config.json**._
 
 ## ⚙ Install dependencies
-Run the **install.bat** file - _This will install all the packages needed for the Discord Bot_
+Run the **firstinstall.bat** file and **secondinstall.bat** file - _This will install all the packages needed for the Discord Bot_
 
 ## ✨ Running Bot
 Run the **start.bat** file - _This will start running the bot with all your information from **config.json.**_<br><br>
